@@ -32,7 +32,7 @@ jobs:
 
       # crowdin/github-action@v2.16.4 — pinned by SHA per repo policy.
       - name: Upload sources to Crowdin
-        uses: crowdin/github-action@c7af9bc98b01694653031fef2a0dc6c7888ce9bc
+        uses: crowdin/github-action@d651c77756acbe11a31d77a6fb79d8a239e1e05a
         with:
           upload_sources: true
           upload_translations: false
