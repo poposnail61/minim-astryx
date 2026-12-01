@@ -43,7 +43,7 @@ jobs:
       # the action push or open its own PR — peter-evans handles that below so
       # we control title/body/labels.
       - name: Download translations from Crowdin
-        uses: crowdin/github-action@c7af9bc98b01694653031fef2a0dc6c7888ce9bc
+        uses: crowdin/github-action@d651c77756acbe11a31d77a6fb79d8a239e1e05a
         with:
           upload_sources: false
           upload_translations: false
@@ -112,7 +112,7 @@ jobs:
 
       # peter-evans/create-pull-request@v7.0.11 — pinned by SHA per repo policy.
       - name: Open translations PR
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1
         with:
           token: ${{ secrets.CROWDIN_PR_TOKEN }}
           branch: l10n/crowdin
